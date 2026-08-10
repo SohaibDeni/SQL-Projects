@@ -1,0 +1,1 @@
+select integer 21 as answer;
