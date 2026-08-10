@@ -1,6 +1,6 @@
 # 📊 SQL Data Deep Dive: Job Market Insights
 
-![EDA Project Overview](.././Images\Image_1.jpg)
+![EDA Project Overview](.././Images/Image_1.jpg)
 
 An analytical SQL project exploring the Data Engineering career landscape using real-world datasets. This repository showcases my proficiency in **writing high-efficiency SQL, architecting complex queries, and translating raw data into strategic career insights**.
 
@@ -31,7 +31,7 @@ To navigate the job market effectively, I focused on three central pillars:
 
 The analysis is performed on a **Star Schema** database structured as follows:
 
-![Data Warehouse Schema](.././Images\Image_2.jpg)
+![Data Warehouse Schema](.././Images/Image_2.jpg)
 
 - **The Fact Layer (`job_postings_fact`):** The core record of roles, locations, and salary data.
 - **The Context (`company_dim`, `skills_dim`):** Descriptive tables providing depth to companies and tech stacks.
