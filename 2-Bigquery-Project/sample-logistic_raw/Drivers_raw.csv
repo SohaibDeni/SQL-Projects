@@ -1,0 +1,51 @@
+driver_id,first_name,last_name,hire_date,termination_date,license_number,license_state,date_of_birth,home_terminal,employment_status,cdl_class,years_experience
+DRV00041,Karen,Martin,19/3/2020,,DL799816232,TN,25/10/1983,Phoenix,Active,A,2
+DRV00053,John,Martin,1/12/2020,,DL818825964,WI,23/9/1978,Miami,Active,A,2
+DRV00063,James,Jones,28/12/2015,,DL750572325,CA,19/10/1979,Minneapolis,Active,A,2
+DRV00124,Thomas,Jackson,17/5/2021,,DL660221300,TN,27/5/1970,Las Vegas,Active,A,2
+DRV00143,Linda,Smith,17/10/2014,,DL584044963,NV,12/8/1984,Dallas,Active,A,2
+DRV00001,Jennifer,Hernandez,31/10/2014,,DL673510887,WA,7/11/1973,Denver,Active,A,3
+DRV00013,Jessica,Jones,21/11/2015,,DL295130056,WI,27/5/1969,Philadelphia,Active,A,3
+DRV00080,Richard,Martin,3/8/2014,,DL867741192,CA,20/6/1976,Atlanta,Active,A,3
+DRV00084,Jessica,Taylor,9/2/2021,,DL841541582,CO,2/9/1991,Las Vegas,Active,A,3
+DRV00110,James,Gonzalez,5/4/2019,,DL551034639,IL,19/1/1977,Kansas City,Active,A,3
+DRV00114,Thomas,Wilson,23/12/2018,,DL565492204,TX,21/4/1982,Los Angeles,Active,A,3
+DRV00141,Thomas,Wilson,26/7/2017,,DL193053577,MI,4/2/1991,Dallas,Active,A,3
+DRV00059,Barbara,Gonzalez,14/12/2012,,DL375139575,CA,25/5/1964,Los Angeles,Active,A,4
+DRV00064,Michael,Smith,8/8/2020,,DL752027025,OK,15/3/1991,Omaha,Active,A,4
+DRV00079,Patricia,Moore,28/6/2021,,DL525904456,MI,16/2/1969,Salt Lake City,Active,A,4
+DRV00138,Jennifer,Thomas,15/8/2019,,DL446071904,OR,10/12/1989,Nashville,Active,A,4
+DRV00145,Susan,Hernandez,26/5/2020,,DL905817775,TN,21/7/1969,Los Angeles,Active,A,4
+DRV00018,Patricia,Martin,1/9/2021,,DL327268503,PA,17/5/1985,Chicago,Active,A,5
+DRV00026,Charles,Miller,10/10/2019,,DL993271900,TX,17/8/1971,Columbus,Active,A,5
+DRV00030,Jessica,Hernandez,22/11/2015,,DL187946147,WI,11/7/1982,Houston,Active,A,5
+DRV00098,David,Anderson,27/8/2019,,DL940348305,UT,15/4/1969,Kansas City,Active,A,5
+DRV00101,John,Davis,18/2/2014,,DL672030854,CA,3/3/1994,Columbus,Active,A,5
+DRV00123,Michael,Gonzalez,20/4/2013,,DL887906704,NY,9/9/1993,Houston,Active,A,5
+DRV00022,Charles,Moore,3/5/2016,,DL917364173,NV,3/1/1976,Memphis,Active,A,6
+DRV00055,Mary,Anderson,1/7/2012,,DL705557720,FL,8/8/1990,New York,Active,A,6
+DRV00060,Jessica,Thomas,8/7/2021,,DL923450567,OK,26/6/1986,Oklahoma City,Active,A,6
+DRV00081,Joseph,Hernandez,13/6/2019,,DL312954978,PA,3/11/1985,Chicago,Active,A,6
+DRV00119,Jennifer,Wilson,29/4/2014,,DL859466878,UT,5/12/1983,Oklahoma City,Active,A,6
+DRV00129,Michael,Smith,19/6/2018,,DL677858758,OH,12/9/1985,Oklahoma City,Active,A,6
+DRV00047,Elizabeth,Miller,4/8/2019,,DL121882877,CO,6/12/1975,Denver,Active,A,7
+DRV00054,James,Williams,23/12/2017,,DL222824732,MN,27/7/1977,Chicago,Active,A,7
+DRV00082,Michael,Anderson,2/5/2013,,DL181600593,MI,28/11/1981,Charlotte,Active,A,7
+DRV00128,John,Thomas,22/12/2012,,DL967797300,CA,24/11/1974,Las Vegas,Active,A,7
+DRV00118,Susan,Anderson,17/7/2019,,DL593641365,TN,19/1/1988,Columbus,Active,A,8
+DRV00025,Jessica,Martinez,17/9/2015,,DL907464398,NE,2/10/1977,Omaha,Active,A,9
+DRV00033,William,Anderson,19/12/2016,,DL904258674,GA,22/5/1991,New York,Active,A,9
+DRV00111,Richard,Jones,3/3/2020,,DL982971099,FL,24/10/1963,Las Vegas,Active,A,9
+DRV00133,Mary,Wilson,21/8/2019,,DL567694547,MO,13/10/1976,Seattle,Active,A,9
+DRV00045,Thomas,Martinez,20/11/2018,,DL365518424,OH,16/12/1988,New York,Active,A,10
+DRV00087,William,Anderson,14/4/2012,,DL360757540,GA,4/7/1965,Charlotte,Active,A,10
+DRV00095,Linda,Thomas,6/3/2020,,DL229981882,MI,28/10/1965,Dallas,Active,A,10
+DRV00120,Jessica,Johnson,14/5/2018,,DL264272995,TN,11/5/1965,Philadelphia,Active,A,10
+DRV00014,Richard,Miller,10/1/2021,,DL153992714,FL,2/2/1969,Salt Lake City,Active,A,11
+DRV00016,Thomas,Gonzalez,9/4/2017,,DL507059676,GA,4/8/1978,Kansas City,Active,A,11
+DRV00050,Robert,Johnson,9/11/2020,,DL356135680,OH,15/2/1974,Seattle,Active,A,11
+DRV00074,William,Brown,12/12/2017,,DL127571992,OK,19/9/1968,Oklahoma City,Active,A,11
+DRV00102,Elizabeth,Rodriguez,4/5/2014,,DL559967386,GA,19/6/1988,Milwaukee,Active,A,11
+DRV00109,Joseph,Davis,29/10/2013,,DL113585139,AZ,13/11/1961,Indianapolis,Active,A,11
+DRV00117,Patricia,Moore,4/10/2015,,DL989817696,TX,26/5/1962,Omaha,Active,A,11
+DRV00121,Mary,Miller,20/7/2012,,DL567600762,IL,7/3/1986,Las Vegas,Active,A,11
