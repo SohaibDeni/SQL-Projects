@@ -15,9 +15,9 @@ An analytical SQL project exploring the Data Engineering career landscape using 
 
 **Quick Code Access:**
 
-1. [`01_top_demanded_skills.sql`](./01_top_demanded_skills.sql) – Tracking skill frequency through table joins. 
-2. [`02_top_paying_skills.sql`](./02_top_paying_skills.sql) – Statistical salary distribution per skill.
-3. [`03_optimal_skills.sql`](./03_optimal_skills.sql) – A custom "Value Score" combining volume and pay.
+1. [`01_top_demanded_skills.sql`](1_EDA/01_top_demanded_skills.sql) – Tracking skill frequency through table joins. 
+2. [`02_top_paying_skills.sql`](1_EDA/02_top_paying_skills.sql) – Statistical salary distribution per skill.
+3. [`03_optimal_skills.sql`](1_EDA/02_top_paying_skills.sql) – A custom "Value Score" combining volume and pay.
 
 ---
 
